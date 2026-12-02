@@ -45,11 +45,11 @@ npm install
 
 # 🔐 Variables de entorno
 
-Crear archivo `.env` en la raíz:
+Copiar `.env.example` como `.env` en la raíz y ajustar los valores. El archivo `.env` no se sube al repositorio:
 
 ```env
 PORT=3000
-MONGO_URI=mongodb://admin:jc20031@ac-bh54uqf-shard-00-00.4phepwm.mongodb.net:27017,ac-bh54uqf-shard-00-01.4phepwm.mongodb.net:27017,ac-bh54uqf-shard-00-02.4phepwm.mongodb.net:27017/?ssl=true&replicaSet=atlas-zxait5-shard-0&authSource=admin&appName=Cluster0
+MONGO_URI=mongodb://localhost:27017/leads
 
 ```
 
@@ -80,30 +80,12 @@ Esto insertará 10 leads de ejemplo en la base de datos.
 
 ---
 
-# 🌍 Deploy
-
-API desplegada en:
-
-👉 https://leads-api-0xwe.onrender.com
-
-Swagger disponible en:
-
-👉 https://leads-api-0xwe.onrender.com/api-docs
-
----
-
 # 📚 Documentación (Swagger)
 
 Accede a:
 
 ```bash
 http://localhost:3000/api-docs
-```
-
-o en producción:
-
-```bash
-https://leads-api-0xwe.onrender.com/api-docs
 ```
 
 Desde ahí puedes probar todos los endpoints.
