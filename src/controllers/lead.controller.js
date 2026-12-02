@@ -134,7 +134,7 @@ const { generateSummary } = require('../services/ai.service.JS');
 
 exports.aiSummary = async (req, res) => {
   try {
-    const { fuente, startDate, endDate } = req.body;
+    const { fuente, startDate, endDate } = req.body ?? {};
 
     let filter = { deleted: false };
 
