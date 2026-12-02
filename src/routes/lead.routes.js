@@ -91,7 +91,7 @@ router.get('/stats', ctrl.getStats);
  *       200:
  *         description: Resumen generado
  */
-router.get('/ai/summary', ctrl.aiSummary);
+router.post('/ai/summary', ctrl.aiSummary);
 router.get('/:id', ctrl.getLeadById);
 router.patch('/:id', ctrl.updateLead);
 router.delete('/:id', ctrl.deleteLead);
